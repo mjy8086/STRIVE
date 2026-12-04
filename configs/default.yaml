@@ -1,0 +1,47 @@
+project_root: ..
+
+models:
+  diagnosis_agent:
+    base_checkpoint: checkpoints/Gemma-4-E4B-it
+    adapter_checkpoint: checkpoints/DiagnosisAgent
+    dtype: bfloat16
+    device_map: auto
+  attribute_agent:
+    base_checkpoint: checkpoints/MedGemma-1.5-4B-it
+    adapter_checkpoint: checkpoints/AttributeAgent
+    dtype: bfloat16
+    device_map: auto
+  temporal_change_agent:
+    base_checkpoint: checkpoints/Gemma-4-E4B-it
+    adapter_checkpoint: checkpoints/TemporalChangeAgent
+    dtype: bfloat16
+    device_map: auto
+  writer_and_validator:
+    model: Qwen3.6-27B
+    base_url_environment: STRIVE_LLM_BASE_URL
+    api_key_environment: STRIVE_LLM_API_KEY
+    extra_body:
+      chat_template_kwargs:
+        enable_thinking: false
+
+resources:
+  expert_evidence: data/expert_evidence.jsonl
+  base_drafts: data/base_drafts.jsonl
+  retrieval_corpus: data/retrieval_corpus.jsonl
+
+validation:
+  chexbert_url_environment: STRIVE_CHEXBERT_URL
+  chexbert_timeout_seconds: 600
+  removal_threshold: 0.3
+
+retrieval:
+  top_k: 3
+
+evaluation:
+  lcc_extractor:
+    model: Gemma-4-31B
+    base_url_environment: STRIVE_LCC_BASE_URL
+    api_key_environment: STRIVE_LCC_API_KEY
+    max_new_tokens: 1024
+    max_new_tokens_limit: 4096
+

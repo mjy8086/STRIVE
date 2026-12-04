@@ -1,0 +1,31 @@
+# Model weights and adapters
+checkpoints/
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Study data, cached expert evidence, and generated reports
+data/
+outputs/
+*.json
+*.jsonl
+*.csv
+*.parquet
+*.dcm
+*.jpg
+*.jpeg
+*.png
+!assets/*.png
+*.log
+
+# Local service credentials and Python build products
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/

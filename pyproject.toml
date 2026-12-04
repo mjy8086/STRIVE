@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strive-lrrg"
+version = "0.1.0"
+description = "Structured temporal reasoning and verification for longitudinal radiology report generation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph>=1.0,<2.0",
+  "openai>=1.40,<3.0",
+  "pydantic>=2.7,<3.0",
+  "PyYAML>=6.0,<7.0",
+]
+
+[project.optional-dependencies]
+local = [
+  "accelerate>=1.0",
+  "Pillow>=10.0",
+  "peft>=0.14",
+  "torch>=2.4",
+  "transformers>=4.51",
+]
+train = [
+  "accelerate>=1.0",
+  "datasets>=2.20",
+  "Pillow>=10.0",
+  "peft>=0.14",
+  "torch>=2.4",
+  "transformers>=4.51",
+  "trl>=1.0",
+]
+test = [
+  "pytest>=7.4",
+]
+
+[project.scripts]
+strive = "strive.cli:main"
+strive-batch = "strive.cli:batch_main"
+strive-lcc = "strive.evaluation.cli:main"
+strive-train = "strive.training.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
