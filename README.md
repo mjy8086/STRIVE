@@ -1,7 +1,11 @@
 # STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation
 
-This repository contains the official implementation of **STRIVE**, accepted to
-**AAAI 2027**.
+**AAAI 2027**
+
+This repository contains the official implementation of **STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation**.
+
+> Junyeong Maeng, Eunsong Kang, and Heung-Il Suk, “STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation,” *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)*, Montréal, Canada, February 16–23, 2027.
+> [[Paper]](https://arxiv.org/abs/2608.24237)
 
 STRIVE generates a chest X-ray report for a current study given the patient's
 prior study and report. Instead of handling every clinical decision inside one
