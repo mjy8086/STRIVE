@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or the LCC metric, please cite the paper below."
+title: "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation"
+type: software
+authors:
+  - family-names: Maeng
+    given-names: Junyeong
+  - family-names: Kang
+    given-names: Eunsong
+  - family-names: Suk
+    given-names: Heung-Il
+license: MIT
+repository-code: "https://github.com/mjy8086/STRIVE"
+url: "https://arxiv.org/abs/2608.24237"
+preferred-citation:
+  type: article
+  title: "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation"
+  authors:
+    - family-names: Maeng
+      given-names: Junyeong
+    - family-names: Kang
+      given-names: Eunsong
+    - family-names: Suk
+      given-names: Heung-Il
+  journal: "arXiv preprint arXiv:2608.24237"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2608.24237"
+      description: "arXiv identifier"
+  url: "https://arxiv.org/abs/2608.24237"

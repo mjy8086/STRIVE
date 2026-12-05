@@ -1,11 +1,18 @@
 # STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation
 
+[![arXiv](https://img.shields.io/badge/arXiv-2608.24237-b31b1b.svg)](https://arxiv.org/abs/2608.24237)
+[![AAAI 2027](https://img.shields.io/badge/AAAI-2027-1f5fa6.svg)](https://aaai.org/conference/aaai/aaai-27/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](https://www.python.org/)
+
 **AAAI 2027**
 
 This repository contains the official implementation of **STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation**.
 
 > Junyeong Maeng, Eunsong Kang, and Heung-Il Suk, “STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation,” *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)*, Montréal, Canada, February 16–23, 2027.
 > [[Paper]](https://arxiv.org/abs/2608.24237)
+
+## Overall Framework
 
 STRIVE generates a chest X-ray report for a current study given the patient's
 prior study and report. Instead of handling every clinical decision inside one
@@ -28,6 +35,7 @@ STRIVE/
 ├── README.md               # this file
 ├── INSTALL.md              # environment, model resources, and service endpoints
 ├── LICENSE                 # MIT
+├── CITATION.cff            # citation metadata for GitHub
 ├── assets/framework.png    # overall framework figure
 ├── docs/LCC.md             # guide to the LCC metric and its extractor
 ├── pyproject.toml          # package metadata and the four commands below
