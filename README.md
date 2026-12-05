@@ -215,7 +215,9 @@ pytest
 
 ## Citation
 
-If you find this work useful, please cite:
+If you find this work useful, please cite our paper. If you use the
+Longitudinal Change Concordance (LCC) metric or its change-proposition extractor
+in your research, please cite the paper as well.
 
 ```bibtex
 @misc{maeng2026strive,

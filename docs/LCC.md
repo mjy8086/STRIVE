@@ -322,3 +322,19 @@ returning `(text, finish_reason)` can replace the backend.
   `--baseline` for the paired difference.
 - Extract the references once and reuse the same reference file for every
   system.
+
+## 7. Citation
+
+If you use LCC or its change-proposition extractor in your research, please cite:
+
+```bibtex
+@misc{maeng2026strive,
+  title         = {STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation},
+  author        = {Maeng, Junyeong and Kang, Eunsong and Suk, Heung-Il},
+  year          = {2026},
+  eprint        = {2608.24237},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2608.24237}
+}
+```
