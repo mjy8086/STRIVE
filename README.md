@@ -213,6 +213,22 @@ The test suite runs on deterministic mock backends and needs no model or data.
 pytest
 ```
 
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@misc{maeng2026strive,
+  title         = {STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation},
+  author        = {Maeng, Junyeong and Kang, Eunsong and Suk, Heung-Il},
+  year          = {2026},
+  eprint        = {2608.24237},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2608.24237}
+}
+```
+
 ## License
 
 MIT. See `LICENSE`.
